@@ -79,6 +79,7 @@ JavaScript is a high-level, dynamic, untyped, and interpreted programming langua
 - [Journey Through The JavaScript MVC Jungle](http://coding.smashingmagazine.com/2012/07/27/journey-through-the-javascript-mvc-jungle/)
 - [Best Practices When Working With JavaScript Templates](http://code.tutsplus.com/tutorials/best-practices-when-working-with-javascript-templates--net-28364)
 - [Object properties in JavaScript](http://www.2ality.com/2012/10/javascript-properties.html)
+- [Preserve Large Numbers and Identifiers in JSON](https://bestjson.com/learn/json-large-numbers)
 - [JavaScript Garden](http://bonsaiden.github.io/JavaScript-Garden/)
 - [Codecademy Self-Paced JavaScript Course](http://www.codecademy.com/tracks/javascript)
 - [Speaking JavaScript](http://speakingjs.com/es5/index.html)
